@@ -1,5 +1,5 @@
 {
-  "revision": "33e7e5787220",
+  "revision": "5d3da4ccc2eb",
   "games": [
     {
       "id": "nova",
@@ -410,27 +410,27 @@
     {
       "id": "barkhan",
       "url": "https://gadaev-sergey.github.io/barkhan/",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "date": "2026-12-23",
-      "commit": "28a49f64b55db6689adc3d000d226edfa4e20b93",
+      "commit": "5e8c504c2c37a732946199caeaa539ce78da6a34",
       "usage": {
-        "inputTokens": 54434800,
-        "cachedInputTokens": 51745854,
-        "outputTokens": 720037,
-        "reasoningOutputTokens": 202680,
-        "totalTokens": 55154837,
+        "inputTokens": 87079864,
+        "cachedInputTokens": 83508320,
+        "outputTokens": 907824,
+        "reasoningOutputTokens": 251653,
+        "totalTokens": 87987688,
         "status": "recorded",
-        "updatedAt": "2026-12-23T14:23:48.840Z",
-        "requests": 219,
-        "turns": 7,
+        "updatedAt": "2026-12-23T16:55:10.868Z",
+        "requests": 349,
+        "turns": 8,
         "models": [
           {
             "model": "claude-opus-5-6",
-            "inputTokens": 54434800,
-            "cachedInputTokens": 51745854,
-            "outputTokens": 720037,
-            "reasoningOutputTokens": 202680,
-            "totalTokens": 55154837,
+            "inputTokens": 87079864,
+            "cachedInputTokens": 83508320,
+            "outputTokens": 907824,
+            "reasoningOutputTokens": 251653,
+            "totalTokens": 87987688,
             "percent": 100
           }
         ]
