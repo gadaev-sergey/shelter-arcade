@@ -1,5 +1,5 @@
 {
-  "revision": "e6158f01d3b4",
+  "revision": "0c91e2e372b6",
   "games": [
     {
       "id": "nova",
@@ -431,6 +431,35 @@
             "outputTokens": 1035210,
             "reasoningOutputTokens": 299441,
             "totalTokens": 107652190,
+            "percent": 100
+          }
+        ]
+      }
+    },
+    {
+      "id": "lesopilka",
+      "url": "https://gadaev-sergey.github.io/lesopilka/",
+      "version": "0.1.0",
+      "date": "2026-12-24",
+      "commit": "873ef922850ad08878cf6b87903f66ef53ea11ef",
+      "usage": {
+        "inputTokens": 9265548,
+        "cachedInputTokens": 8763646,
+        "outputTokens": 184117,
+        "reasoningOutputTokens": 34893,
+        "totalTokens": 9449665,
+        "status": "recorded",
+        "updatedAt": "2026-12-24T15:01:16.152Z",
+        "requests": 48,
+        "turns": 1,
+        "models": [
+          {
+            "model": "claude-opus-5-6",
+            "inputTokens": 9265548,
+            "cachedInputTokens": 8763646,
+            "outputTokens": 184117,
+            "reasoningOutputTokens": 34893,
+            "totalTokens": 9449665,
             "percent": 100
           }
         ]
