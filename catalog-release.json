@@ -1,6 +1,35 @@
 {
-  "revision": "56b507432187",
+  "revision": "eed76d6929d9",
   "games": [
+    {
+      "id": "dead-tide",
+      "url": "https://gadaev-sergey.github.io/dead-tide/",
+      "version": "1.1.0",
+      "date": "2026-12-28",
+      "commit": "a012fcdbc69e5c3faaed663d4f691ec441559635",
+      "usage": {
+        "inputTokens": 11946526,
+        "cachedInputTokens": 11857033,
+        "outputTokens": 27461,
+        "reasoningOutputTokens": 4433,
+        "totalTokens": 11973987,
+        "status": "recorded",
+        "updatedAt": "2026-12-28T09:03:55.638Z",
+        "requests": 64,
+        "turns": 1,
+        "models": [
+          {
+            "model": "gpt-6.3-astra",
+            "inputTokens": 11946526,
+            "cachedInputTokens": 11857033,
+            "outputTokens": 27461,
+            "reasoningOutputTokens": 4433,
+            "totalTokens": 11973987,
+            "percent": 100
+          }
+        ]
+      }
+    },
     {
       "id": "nova",
       "url": "https://gadaev-sergey.github.io/nova/",
