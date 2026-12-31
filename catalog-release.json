@@ -1,30 +1,30 @@
 {
-  "revision": "2ede983cc1f6",
+  "revision": "e790a356fa51",
   "games": [
     {
       "id": "dead-tide",
       "url": "https://gadaev-sergey.github.io/dead-tide/",
-      "version": "2.22.0",
+      "version": "2.23.0",
       "date": "2026-12-31",
-      "commit": "d6c65eae8cc19fa200cbc7ae6e8d332b38b8fa8d",
+      "commit": "53ca9dc1ffa109008d43fd1d94b7efe751d1c206",
       "usage": {
-        "inputTokens": 337775657,
-        "cachedInputTokens": 333010437,
-        "outputTokens": 873714,
-        "reasoningOutputTokens": 163836,
-        "totalTokens": 338649371,
+        "inputTokens": 557518281,
+        "cachedInputTokens": 550256831,
+        "outputTokens": 1451706,
+        "reasoningOutputTokens": 284577,
+        "totalTokens": 558969987,
         "status": "recorded",
-        "updatedAt": "2026-12-31T06:46:02.516Z",
-        "requests": 2441,
-        "turns": 35,
+        "updatedAt": "2026-12-31T14:03:26.118Z",
+        "requests": 3978,
+        "turns": 62,
         "models": [
           {
             "model": "gpt-6.3-astra",
-            "inputTokens": 337775657,
-            "cachedInputTokens": 333010437,
-            "outputTokens": 873714,
-            "reasoningOutputTokens": 163836,
-            "totalTokens": 338649371,
+            "inputTokens": 557518281,
+            "cachedInputTokens": 550256831,
+            "outputTokens": 1451706,
+            "reasoningOutputTokens": 284577,
+            "totalTokens": 558969987,
             "percent": 100
           }
         ]
